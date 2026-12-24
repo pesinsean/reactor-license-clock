@@ -1,95 +1,95 @@
-license_ends,reactor,state,net_mw,renewal,plan_window_starts,date_source
-2029-08-22,Nine Mile Point 1,NY,630,applied,,NRC
-2029-09-18,Ginna,NY,582,applied,,NRC
-2032-12-14,Quad Cities 1,IL,908,planned,2027-01,NRC
-2032-12-14,Quad Cities 2,IL,911,planned,2027-01,NRC
-2033-08-09,Prairie Island 1,MN,521,applied,,NRC
-2034-01-18,Cooper,NE,770,applied,,NRC
-2034-05-20,Arkansas Nuclear One 1,AR,833,planned,2029-10,NRC
-2034-07-31,Calvert Cliffs 1,MD,872,none,,NRC
-2034-10-17,FitzPatrick,NY,848,none,,NRC
-2034-10-25,Cook 1,MI,1009,planned,2027-01,NRC
-2034-10-29,Prairie Island 2,MN,519,applied,,NRC
-2034-12-27,Brunswick 2,NC,932,applied,,NRC
-2035-07-31,Millstone 2,CT,853,planned,2028-10,NRC
-2035-11-09,Watts Bar 1,TN,1123,planned,2026-10,NEI
-2036-01-29,Beaver Valley 1,PA,907,planned,2028-07,NRC
-2036-08-13,Calvert Cliffs 2,MD,854,none,,NRC
-2036-08-13,Salem 1,NJ,1146,planned,2028-10,NRC
-2036-09-08,Brunswick 1,NC,938,applied,,NRC
-2037-04-22,Davis-Besse,OH,894,planned,2029-07,NRC
-2037-06-25,Farley 1,AL,874,planned,2027-04,NRC
-2037-12-23,Cook 2,MI,1168,planned,2027-01,NRC
-2038-07-17,Arkansas Nuclear One 2,AR,985,planned,2033-10,NRC
-2040-04-18,Salem 2,NJ,1139,planned,2028-10,NRC
-2040-09-17,Sequoyah 1,TN,1152,planned,2029-10,NRC
-2041-03-31,Farley 2,AL,896,planned,2027-04,NRC
-2041-06-12,McGuire 1,NC,1158,none,,NRC
-2041-09-15,Sequoyah 2,TN,1126,planned,2029-10,NRC
-2042-04-17,LaSalle 1,IL,1131,none,,NRC
-2042-07-17,Susquehanna 1,PA,1247,none,,NRC
-2043-03-03,McGuire 2,NC,1158,none,,NRC
-2043-12-05,Catawba 1,SC,1160,none,,NRC
-2043-12-05,Catawba 2,SC,1150,none,,NRC
-2043-12-16,LaSalle 2,IL,1134,none,,NRC
-2043-12-20,Columbia,WA,1151,none,,NRC
-2044-03-23,Susquehanna 2,PA,1247,none,,NRC
-2044-10-18,Callaway,MO,1247,planned,2028-10,NRC
-2044-10-19,Waterford 3,LA,1165,none,,NRC
-2044-10-26,Limerick 1,PA,1120,none,,NRC
-2044-10-31,Byron 1,IL,1164,none,,NRC
-2044-11-02,Diablo Canyon 1,CA,1122,none,,NRC
-2044-11-02,Grand Gulf 1,MS,1401,none,,NRC
-2045-03-11,Wolf Creek 1,KS,1225,planned,2030-01,NRC
-2045-03-21,Fermi 2,MI,1141,none,,NRC
-2045-06-01,Palo Verde 1,AZ,1311,planned,2027-10,NRC
-2045-08-26,Diablo Canyon 2,CA,1118,none,,NRC
-2045-08-30,River Bend 1,LA,968,none,,NRC
-2045-11-25,Millstone 3,CT,1220,planned,2028-10,NRC
-2046-04-11,Hope Creek 1,NJ,1172,planned,2028-10,NRC
-2046-04-24,Palo Verde 2,AZ,1314,planned,2027-10,NRC
-2046-10-17,Braidwood 1,IL,1183,none,,NRC
-2046-10-24,Harris 1,NC,964,none,,NRC
-2046-10-31,Nine Mile Point 2,NY,1144,none,,NRC
-2046-11-06,Byron 2,IL,1136,none,,NRC
-2046-11-07,Perry 1,OH,1240,planned,2027-07,NRC
-2047-01-16,Vogtle 1,GA,1150,none,,NRC
-2047-04-17,Clinton,IL,1065,none,,NRC
-2047-05-27,Beaver Valley 2,PA,901,planned,2028-07,NRC
-2047-08-21,South Texas 1,TX,1300,none,,NRC
-2047-11-25,Palo Verde 3,AZ,1312,planned,2027-10,NRC
-2047-12-18,Braidwood 2,IL,1154,none,,NRC
-2048-12-16,South Texas 2,TX,1280,none,,NRC
-2049-02-09,Vogtle 2,GA,1152,none,,NRC
-2049-06-22,Limerick 2,PA,1122,none,,NRC
-2049-12-22,Dresden 2,IL,902,approved,,NRC
-2050-02-08,Comanche Peak 1,TX,1205,none,,NRC
-2050-03-15,Seabrook 1,NH,1248,none,,NRC
-2050-07-31,Robinson 2,SC,759,approved,,NRC
-2050-09-08,Monticello,MN,617,approved,,NRC
-2050-10-05,Point Beach 1,WI,596,approved,,NRC
-2051-01-12,Dresden 3,IL,895,approved,,NRC
-2052-05-25,Surry 1,VA,838,approved,,NRC
-2052-07-19,Turkey Point 3,FL,837,approved,,NRC
-2053-01-29,Surry 2,VA,838,approved,,NRC
-2053-02-02,Comanche Peak 2,TX,1195,none,,NRC
-2053-02-06,Oconee 1,SC,847,approved,,NRC
-2053-03-08,Point Beach 2,WI,601,approved,,NRC
-2053-04-10,Turkey Point 4,FL,861,approved,,NRC
-2053-08-08,Peach Bottom 2,PA,1265,approved,,NRC
-2053-10-06,Oconee 2,SC,848,approved,,NRC
-2053-12-20,Browns Ferry 1,AL,1256,approved,,NRC
-2054-06-28,Browns Ferry 2,AL,1259,approved,,NRC
-2054-07-02,Peach Bottom 3,PA,1285,approved,,NRC
-2054-07-19,Oconee 3,SC,859,approved,,NRC
-2054-08-06,Hatch 1,GA,876,approved,,NRC
-2055-10-22,Watts Bar 2,TN,1122,none,,NEI
-2056-03-01,St. Lucie 1,FL,981,approved,,NRC
-2056-07-02,Browns Ferry 3,AL,1260,approved,,NRC
-2058-04-01,North Anna 1,VA,948,approved,,NRC
-2058-06-13,Hatch 2,GA,883,approved,,NRC
-2060-08-21,North Anna 2,VA,944,approved,,NRC
-2062-08-03,Vogtle 3,GA,1133,none,,NEI
-2062-08-06,Summer,SC,971,approved,,NRC
-2063-04-06,St. Lucie 2,FL,987,approved,,NRC
-2063-07-28,Vogtle 4,GA,1133,none,,NEI
+license_ends,reactor,state,mw,renewal,plan_window_starts,date_source
+2029-08-22,Nine Mile Point 1,NY,642,applied,,page
+2029-09-18,Ginna,NY,614,applied,,page
+2032-12-14,Quad Cities 1,IL,1009,planned,2027-01,page
+2032-12-14,Quad Cities 2,IL,1009,planned,2027-01,page
+2033-08-09,Prairie Island 1,MN,593,applied,,page
+2034-01-18,Cooper,NE,801,applied,,page
+2034-05-20,Arkansas Nuclear One 1,AR,902,planned,2029-10,page
+2034-07-31,Calvert Cliffs 1,MD,918,none,,page
+2034-10-17,FitzPatrick,NY,883,none,,page
+2034-10-25,Cook 1,MI,1152,planned,2027-01,page
+2034-10-29,Prairie Island 2,MN,593,applied,,page
+2034-12-27,Brunswick 2,NC,1002,applied,,page
+2035-07-31,Millstone 2,CT,910,planned,2028-10,page
+2036-01-29,Beaver Valley 1,PA,923,planned,2028-07,page
+2036-02-07,Watts Bar 1,TN,1270,planned,2026-10,amendment
+2036-08-13,Calvert Cliffs 2,MD,932,none,,page
+2036-08-13,Salem 1,NJ,1170,planned,2028-10,page
+2036-09-08,Brunswick 1,NC,1002,applied,,page
+2037-04-22,Davis-Besse,OH,925,planned,2029-07,page
+2037-06-25,Farley 1,AL,888,planned,2027-04,page
+2037-12-23,Cook 2,MI,1133,planned,2027-01,page
+2038-07-17,Arkansas Nuclear One 2,AR,942,planned,2033-10,page
+2040-04-18,Salem 2,NJ,1170,planned,2028-10,page
+2040-09-17,Sequoyah 1,TN,1220,planned,2029-10,page
+2041-03-31,Farley 2,AL,888,planned,2027-04,page
+2041-06-12,McGuire 1,NC,1220,none,,page
+2041-09-15,Sequoyah 2,TN,1220,planned,2029-10,page
+2042-04-17,LaSalle 1,IL,1170,none,,page
+2042-07-17,Susquehanna 1,PA,1266,none,,page
+2043-03-03,McGuire 2,NC,1220,none,,page
+2043-12-05,Catawba 1,SC,1205,none,,page
+2043-12-05,Catawba 2,SC,1205,none,,page
+2043-12-16,LaSalle 2,IL,1170,none,,page
+2043-12-20,Columbia,WA,1200,none,,page
+2044-03-23,Susquehanna 2,PA,1266,none,,page
+2044-10-18,Callaway,MO,1236,planned,2028-10,page
+2044-10-26,Limerick 1,PA,1138,none,,page
+2044-10-31,Byron 1,IL,1225,none,,page
+2044-11-01,Grand Gulf 1,MS,1440,none,,page
+2044-11-02,Diablo Canyon 1,CA,1159,none,,page+20
+2044-12-18,Waterford 3,LA,1200,none,,page
+2045-03-11,Wolf Creek 1,KS,1296,planned,2030-01,page
+2045-03-20,Fermi 2,MI,1217,none,,page
+2045-06-01,Palo Verde 1,AZ,1403,planned,2027-10,page
+2045-08-26,Diablo Canyon 2,CA,1164,none,,page+20
+2045-08-29,River Bend 1,LA,1036,none,,page
+2045-11-25,Millstone 3,CT,1350,planned,2028-10,page
+2046-04-11,Hope Creek 1,NJ,1291,planned,2028-10,page
+2046-04-24,Palo Verde 2,AZ,1403,planned,2027-10,page
+2046-10-17,Braidwood 1,IL,1225,none,,page
+2046-10-24,Harris 1,NC,951,none,,page
+2046-10-31,Nine Mile Point 2,NY,1259,none,,page
+2046-11-06,Byron 2,IL,1225,none,,page
+2046-11-07,Perry 1,OH,1312,planned,2027-07,page+20
+2047-01-16,Vogtle 1,GA,1215,none,,page
+2047-04-17,Clinton,IL,1138,none,,page+20
+2047-05-27,Beaver Valley 2,PA,923,planned,2028-07,page
+2047-08-20,South Texas 1,TX,1354,none,,page
+2047-11-25,Palo Verde 3,AZ,1403,planned,2027-10,page
+2047-12-18,Braidwood 2,IL,1225,none,,page
+2048-12-15,South Texas 2,TX,1354,none,,page
+2049-02-09,Vogtle 2,GA,1215,none,,page
+2049-06-22,Limerick 2,PA,1138,none,,page
+2049-12-22,Dresden 2,IL,1009,approved,,page+20
+2050-02-08,Comanche Peak 1,TX,1215,none,,page
+2050-03-15,Seabrook 1,NH,1242,none,,page
+2050-07-31,Robinson 2,SC,769,approved,,page+20
+2050-09-08,Monticello,MN,685,approved,,page+20
+2050-10-05,Point Beach 1,WI,643,approved,,page+20
+2051-01-12,Dresden 3,IL,1009,approved,,page+20
+2052-05-25,Surry 1,VA,848,approved,,page+20
+2052-07-19,Turkey Point 3,FL,877,approved,,page
+2053-01-29,Surry 2,VA,848,approved,,page+20
+2053-02-02,Comanche Peak 2,TX,1215,none,,page
+2053-02-06,Oconee 1,SC,887,approved,,page+20
+2053-03-08,Point Beach 2,WI,643,approved,,page+20
+2053-04-10,Turkey Point 4,FL,760,approved,,page
+2053-08-08,Peach Bottom 2,PA,1499,approved,,page
+2053-10-06,Oconee 2,SC,887,approved,,page+20
+2053-12-20,Browns Ferry 1,AL,1281,approved,,page+20
+2054-06-28,Browns Ferry 2,AL,1281,approved,,page+20
+2054-07-02,Peach Bottom 3,PA,1377,approved,,page
+2054-07-19,Oconee 3,SC,893,approved,,page+20
+2054-08-06,Hatch 1,GA,924,approved,,page+20
+2055-10-21,Watts Bar 2,TN,1270,none,,page
+2056-03-01,St. Lucie 1,FL,1080,approved,,page+20
+2056-07-02,Browns Ferry 3,AL,1292,approved,,page+20
+2058-04-01,North Anna 1,VA,980,approved,,page+20
+2058-06-13,Hatch 2,GA,924,approved,,page+20
+2060-08-21,North Anna 2,VA,980,approved,,page+20
+2062-08-03,Vogtle 3,GA,1114,none,,page
+2062-08-06,Summer,SC,1030,approved,,page
+2063-04-06,St. Lucie 2,FL,1080,approved,,page+20
+2063-07-28,Vogtle 4,GA,1114,none,,page

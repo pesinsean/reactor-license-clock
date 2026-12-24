@@ -6,11 +6,11 @@ const get = k => L.FLEET.find(r => r[0] === k);
 
 test('licenses.js matches data/licenses.csv', () => { assert.equal(rows.length, 94); rows.forEach((r, i) => assert.deepEqual(L.FLEET[i], [r[1], r[2], +r[3], r[0], r[4], r[5]])); });
 test('94 reactors: 25 approved, 7 under review, 25 planned, 37 with no named plan', () => assert.deepEqual(['approved', 'applied', 'planned', 'none'].map(L.count), [25, 7, 25, 37]));
-test('total capacity is about 97 gigawatts', () => assert.equal(Math.round(L.TOTAL / 1000), 97));
-test('headline: 14 end by 2035. Six have applied, six plan to, and two have no named plan', () => {
-  const o = rows.filter(r => +r[0].slice(0, 4) <= 2035); assert.equal(o.length, 14); assert.equal(L.over(2035).length, 14);
+test('total capacity is about 102 gigawatts', () => assert.equal(Math.round(L.TOTAL / 1000), 102));
+test('headline: 13 end by 2035. Six have applied, five plan to, and two have no named plan', () => {
+  const o = rows.filter(r => +r[0].slice(0, 4) <= 2035); assert.equal(o.length, 13); assert.equal(L.over(2035).length, 13);
   const by = s => o.filter(r => r[4] === s).map(r => r[1]).sort();
-  assert.equal(by('applied').length, 6); assert.equal(by('planned').length, 6); assert.deepEqual(by('none'), ['Calvert Cliffs 1', 'FitzPatrick']); assert.equal(by('approved').length, 0);
+  assert.equal(by('applied').length, 6); assert.equal(by('planned').length, 5); assert.deepEqual(by('none'), ['Calvert Cliffs 1', 'FitzPatrick']); assert.equal(by('approved').length, 0);
 });
 test('known end dates: Ginna 2029, Dresden 2 2049, Hatch 1 2054, St. Lucie 2 2063', () => {
   assert.equal(get('Ginna')[3], '2029-09-18'); assert.equal(get('Dresden 2')[3], '2049-12-22'); assert.equal(get('Hatch 1')[3], '2054-08-06'); assert.equal(get('St. Lucie 2')[3], '2063-04-06');
@@ -22,5 +22,10 @@ test('capacity never rises with time or falls when more renewals are approved', 
   const sets = [[], ['applied'], ['applied', 'planned'], ['applied', 'planned', 'none']];
   for (let y = 2027; y <= 2070; y++) sets.forEach((s, i) => { assert(L.left(y, s) <= L.left(y - 1, s)); if (i) assert(L.left(y, s) >= L.left(y, sets[i - 1])); });
 });
-test('90 dates come from federal regulators and 4 from the industry list', () => { assert.equal(rows.filter(r => r[6] === 'NRC').length, 90); assert.deepEqual(rows.filter(r => r[6] === 'NEI').map(r => r[1]).sort(), ['Vogtle 3', 'Vogtle 4', 'Watts Bar 1', 'Watts Bar 2']); });
+test('69 dates are on the reactor page, 24 add an approved renewal, and Watts Bar 1 uses its amendment', () => {
+  const by = k => rows.filter(r => r[6] === k); assert.equal(by('page').length, 69); assert.equal(by('page+20').length, 24); assert.deepEqual(by('amendment').map(r => r[1]), ['Watts Bar 1']);
+});
+test('dates that were corrected on December 24, 2026', () => {
+  for (const [k, d] of [['Watts Bar 1', '2036-02-07'], ['Watts Bar 2', '2055-10-21'], ['Waterford 3', '2044-12-18'], ['Grand Gulf 1', '2044-11-01'], ['Fermi 2', '2045-03-20'], ['River Bend 1', '2045-08-29'], ['South Texas 1', '2047-08-20'], ['South Texas 2', '2048-12-15']]) assert.equal(get(k)[3], d, k);
+});
 console.log(n + ' tests passed');
