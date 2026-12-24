@@ -28,6 +28,8 @@ node tests/licenses.test.js
 
 The tests need Node.js (CI uses version 22) and no packages.
 
+CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then `npm run lint`.
+
 ## Notes and limits
 
 - A license is permission to run, not a promise. Owners can close a reactor early.

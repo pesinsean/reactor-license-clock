@@ -61,7 +61,7 @@ $('key').innerHTML=Object.entries(L.STATUS).map(([k,v])=>`<span><i style="backgr
 $('tb').innerHTML=L.next().slice(0,12).map(q=>`<tr><td>${q.name}, ${q.state}</td><td>${nice(q.ends)}</td><td>${nice(q.by)}</td><td>${q.plan?'File from '+MON[q.plan.slice(5)-1].slice(0,3)+' '+q.plan.slice(0,4)+(q.late?', after the mark':''):'None named'}</td></tr>`).join('');
 $('late').textContent=L.next().filter(q=>q.late).map(q=>`${q.name} plans to file from ${MON[q.plan.slice(5)-1]} ${q.plan.slice(0,4)}, after its mark of ${nice(q.by)}.`).join(' ');
 const at=ev=>{if(!geo)return;const i=Math.floor((ev.clientY-$('rows').getBoundingClientRect().top-geo.t)/geo.h),q=i>=0&&i<L.FLEET.length?i:null;if(q!==pick){pick=q;rows()}};$('rows').addEventListener('pointermove',at);$('rows').addEventListener('pointerdown',at);$('rows').addEventListener('pointerleave',ev=>{if(ev.pointerType==='mouse'){pick=null;rows()}});
-$('year').addEventListener('input',e=>{s.year=+e.target.value;show()});for(const g of G)$(g).addEventListener('change',e=>{s.on=G.filter(k=>$(k).checked);show()});
+$('year').addEventListener('input',e=>{s.year=+e.target.value;show()});for(const g of G)$(g).addEventListener('change',()=>{s.on=G.filter(k=>$(k).checked);show()});
 const ok=x=>x&&x.year>=2027&&x.year<=2070&&Array.isArray(x.on)&&x.on.every(g=>G.includes(g)),go=d=>{let x=ok(d)?d:null;if(!x)try{x=JSON.parse(localStorage.getItem('rlc1'))}catch{}if(ok(x))s={year:x.year,on:x.on};show()},h=window.claude?.hot;h?.snapshot?.(()=>s);h?.ready?h.ready(go):go(h?.data);
 const ro=new ResizeObserver(()=>{area();rows()});ro.observe($('area'));ro.observe($('rows'));
 }</script></body></html>
