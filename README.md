@@ -10,6 +10,10 @@ A clock of all 94 operating U.S. nuclear reactor licenses: when each one ends, w
 
 [![The reactor license page: 81 of 94 licenses are still good after 2035, with a chart of licensed capacity falling over time](docs/screenshot.png)](https://pesinsean.github.io/reactor-license-clock/)
 
+## Background
+
+The topic grew out of a Duke course on energy systems modeling (ENV 716) that I took in fall 2025. This is a solo project with a new question and newer data, done after the class and published in December 2026. There's no original paper to link, and no course assignment is included.
+
 ## What's here
 
 | File | What it does |
@@ -29,6 +33,17 @@ node tests/licenses.test.js
 The tests need Node.js (CI uses version 22) and no packages.
 
 CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then `npm run lint`.
+
+## Method
+
+1. List every operating reactor and the date its license ends, from federal records.
+2. Add 20 years where regulators have approved a renewal their page doesn't show yet.
+3. Mark who has applied to renew, who has told regulators they plan to, and who hasn't said.
+4. Count licenses and capacity by the year they end.
+
+## Check against published numbers
+
+EIA counts 94 operating reactors, the same as here, with 98,441 MW of net summer capacity. The capacities here add up to 101,784 MW, 3.4% more. That's the direction I'd expect, because this uses the size stamped on the generator and EIA's figure is what plants can send out in summer.
 
 ## Notes and limits
 
@@ -50,8 +65,9 @@ The first version, posted December 24, 2026, said 14 licenses end by 2035. It mi
 - Nuclear Regulatory Commission, Watts Bar 1 license amendment 171, December 23, 2024, https://www.nrc.gov/docs/ML2431/ML24312A005.pdf
 - EPA eGRID2023, revision 2, https://www.epa.gov/egrid/detailed-data
 - Federal Register, April 19 and 20, 2021, exemptions for Nine Mile Point 1 and Ginna
+- Check on the count and capacity: EIA, Nuclear explained: U.S. nuclear industry, https://www.eia.gov/energyexplained/nuclear/us-nuclear-industry.php
 
-The topic grew out of a Duke course on energy systems modeling (ENV 716) that Sean Pesin took in fall 2025. Sean and Claude built this together afterward, with a new question and newer public data. No course assignment is included.
+Built with Claude.
 
 ## License
 
