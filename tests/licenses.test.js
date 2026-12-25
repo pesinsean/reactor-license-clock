@@ -28,4 +28,5 @@ test('69 dates are on the reactor page, 24 add an approved renewal, and Watts Ba
 test('dates that were corrected on December 24, 2026', () => {
   for (const [k, d] of [['Watts Bar 1', '2036-02-07'], ['Watts Bar 2', '2055-10-21'], ['Waterford 3', '2044-12-18'], ['Grand Gulf 1', '2044-11-01'], ['Fermi 2', '2045-03-20'], ['River Bend 1', '2045-08-29'], ['South Texas 1', '2047-08-20'], ['South Texas 2', '2048-12-15']]) assert.equal(get(k)[3], d, k);
 });
+test("total capacity is 3.4% above EIA's net summer figure of 98,441 MW", () => assert.equal(Math.round((L.TOTAL / 98441 - 1) * 1000), 34));
 console.log(n + ' tests passed');
